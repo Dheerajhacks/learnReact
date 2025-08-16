@@ -1,12 +1,12 @@
-import Student from "./Student";
+import List from "./List";
 
 function App() {
+  const fruits = [{id: 1, name : "apple", cal : 95},
+         {id: 2, name : 'orange', cal : 105}, {id: 3,name : 'banana', cal : 90}]
+    
   return (
   <>
-  <Student name="Spongebob" age= "30"/>
-  <Student name="patrick" age= {24}/>
-  <Student name="squid game" age= {50}/>
-  <Student name="alice in border land" age= {2}/>
+  <List items = {fruits} category="fruits"></List>
   </>
   );
 
