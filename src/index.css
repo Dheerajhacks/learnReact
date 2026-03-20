@@ -1,10 +1,4 @@
-.student{
-  font-family: Arial, sans-serif;
-  font-size: 2em;
-  padding: 10px;
-  border: 1px solid hsla(0, 0%, 80%);
-  margin: 0;
-}
-.student p{
-  margin: 0;
+.box{
+    border: 3px solid black;
+    padding: 25px;
 }
